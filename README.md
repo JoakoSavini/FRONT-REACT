@@ -2,8 +2,6 @@
 
 Este repositorio contiene el frontend de una aplicación CRUD de productos y usuarios, desarrollado con **React** y **Vite**.
 
-> ⚠️ Para que este proyecto funcione correctamente, asegúrate de tener el backend corriendo. Puedes encontrar el repositorio del backend acá: [https://github.com/milesivit/back-nodejs](https://github.com/milesivit/back-nodejs)
-
 ## Requisitos
 
 - [Node.js](https://nodejs.org/)
