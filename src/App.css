@@ -40,3 +40,9 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Contenido principal con margen superior para compensar el navbar fijo */
+.main-content {
+  padding-top: 70px;
+  min-height: 100vh;
+}

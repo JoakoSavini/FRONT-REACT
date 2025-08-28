@@ -24,6 +24,7 @@ export const UserProvider = ({ children }) => {
     };
     
     const addUser = async (newUser) => {
+        console.log("Payload enviado al backend:", newUser); // <-- VERIFICAR
         setLoading(true);
         try {
             const { data: responseData } = await axios.post(BASE_URL, newUser);
